@@ -1,0 +1,23 @@
+{
+  "name": "snakes-ladders",
+  "version": "1.0.0",
+  "description": "A simple console-based Snakes & Ladders game built using Node.js with Mocha and Chai for testing.",
+  "main": "src/game.js",
+"scripts": {
+  "test": "mocha specs/**/*.test.js --reporter spec"
+},
+  "keywords": [
+    "snakes",
+    "ladders",
+    "nodejs",
+    "game",
+    "mocha",
+    "chai"
+  ],
+  "author": "Shahib Khan",
+  "license": "ISC",
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.7"
+  }
+}
