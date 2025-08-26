@@ -48,7 +48,7 @@ snakes-ladders/
 ##  Installation & Setup
 1. Clone the repo:
    ```bash
-   git clone <your-github-repo-url>
+   git clone <https://github.com/SHAHIBKHANIR/snakes-ladders>
    cd snakes-ladders
    ```
 2. Install dependencies:
